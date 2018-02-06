@@ -11,5 +11,5 @@ Linear Classification;
 
 ## KNN
 - What is the deal with the white regions?
-!https://www.kdnuggets.com/wp-content/uploads/knn1.png!
+! (https://www.kdnuggets.com/wp-content/uploads/knn1.png)
 The white regions are where there is no majority.
