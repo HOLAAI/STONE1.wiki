@@ -8,7 +8,7 @@ L2-distance;
 Hyperparameters;
 validation;
 Linear Classification;
-
+Curse of Dimensionality;
 ## KNN
 - What is the deal with the white regions?
 ! (https://www.kdnuggets.com/wp-content/uploads/knn1.png)
