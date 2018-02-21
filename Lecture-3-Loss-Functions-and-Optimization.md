@@ -18,7 +18,11 @@ Softmax Classifier;
 - Suppose that we found a W such that L = 0. Is this W unique?
 
 ## Regularization
-- L1 regularization
-- L2 regularization
+
+- L1, L2, Elastic regularization
+Deep learning에는 많이 사용하지 않음
+- Max norm regularization
+- Dropout
+- Batch normalization, stochastic depth
 
 ## Softmax
