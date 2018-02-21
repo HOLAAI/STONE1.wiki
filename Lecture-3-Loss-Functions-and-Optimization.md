@@ -20,7 +20,7 @@ Softmax Classifier;
 ## Regularization
 
 - L1, L2, Elastic regularization
-#### Deep learning에는 많이 사용하지 않음
+-- Deep learning에는 많이 사용하지 않음
 - Max norm regularization
 - Dropout
 - Batch normalization, stochastic depth
