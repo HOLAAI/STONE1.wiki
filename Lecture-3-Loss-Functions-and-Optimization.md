@@ -26,3 +26,4 @@ Softmax Classifier;
 - Batch normalization, stochastic depth
 
 ## Softmax
+- SVM vs Softmax : SVM은 경계를 넘어가면 학습을 중단, softmax는 좋은 score를 받아도, 확률이 1이 되게 하기 위해 계속 학습할 수 있음
