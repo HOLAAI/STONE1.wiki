@@ -31,3 +31,5 @@ L = -log(exp(s)/sum(exp(s_all))<br/>
 - SVM vs Softmax : SVM은 경계를 넘어가면 학습을 중단, softmax는 좋은 score를 받아도, 확률이 1이 되게 하기 위해 계속 학습할 수 있음
 
 ## Optimization
+Numerical Gradient : 시간이 많이 걸리나 debug 용으로 사용
+SGD : 모든 dataset을 학습하면 매우 오래 걸리고 메모리 제한이 있어 mini batch로 나누어 학습.
