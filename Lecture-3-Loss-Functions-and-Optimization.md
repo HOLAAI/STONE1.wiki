@@ -33,3 +33,4 @@ L = -log(exp(s)/sum(exp(s_all))<br/>
 ## Optimization
 Numerical Gradient : 시간이 많이 걸리나 debug 용으로 사용
 SGD : 모든 dataset을 학습하면 매우 오래 걸리고 메모리 제한이 있어 mini batch로 나누어 학습.
+
